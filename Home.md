@@ -1,6 +1,9 @@
 # About
 This repository is dedicated for the development of [automated tests for the Workflow module](https://www.drupal.org/node/893294). 
 
+## Scope
+* We check every `*.routing.yml` file and create a new issue for every route specified in the modules.
+
 # Contributing
 ## Writing test cases
 Before we start developing automated tests, we should create a list of functionalities we are planning to test. We already created two milestones `UI tests` and `Unit Tests`. As the workflow module comes with several child modules, we created labels for every single child module which we can attach to issues.
